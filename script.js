@@ -7,16 +7,16 @@ let arr = [
 ];
 
 function PrintDeveloperbyMap() {
-  arr.filter((ele, index, arr) => {
+  arr.map((ele, index, arr) => {
     if (ele.profession === "developer") {
-      console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+      console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Profession : ${ele.profession}`);
     }
   });
 }
 
 function PrintDeveloperbyForEach() {
   arr.forEach(ele => {
-    if (ele.profession === "developer") console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+    if (ele.profession === "developer") console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Profession : ${ele.profession}`);
   });
 }
 
@@ -30,7 +30,7 @@ function addData() {
 
   arr.push(employee);
   arr.map((ele) => {
-    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Profession : ${ele.profession}`);
   })
 
 }
@@ -40,7 +40,7 @@ function removeAdmin() {
     return ele.profession !== "admin";
   })
   arr.map((ele) => {
-    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Profession : ${ele.profession}`);
   })
 }
 
@@ -53,6 +53,6 @@ function concatenateArray() {
 
   const newArr = arr.concat(arr2);
   newArr.map((ele) => {
-    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Profession : ${ele.profession}`);
   })
 }
