@@ -7,21 +7,52 @@ let arr = [
 ];
 
 function PrintDeveloperbyMap() {
-  //Write your code here , just console.log
+  arr.filter((ele, index, arr) => {
+    if (ele.profession === "developer") {
+      console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+    }
+  });
 }
 
 function PrintDeveloperbyForEach() {
-  //Write your code here , just console.log
+  arr.forEach(ele => {
+    if (ele.profession === "developer") console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+  });
 }
 
 function addData() {
-  //Write your code here, just console.log
+  const employee = {
+    id: 4,
+    name: "susan",
+    age: "20",
+    profession: "intern"
+  }
+
+  arr.push(employee);
+  arr.map((ele) => {
+    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+  })
+
 }
 
 function removeAdmin() {
-  //Write your code here, just console.log
+  arr = arr.filter((ele, index, arr) => {
+    return ele.profession !== "admin";
+  })
+  arr.map((ele) => {
+    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+  })
 }
 
 function concatenateArray() {
-  //Write your code here, just console.log
+  let arr2 = [
+    { id: 4, name: "rohan", age: "21", profession: "developer" },
+    { id: 5, name: "neha", age: "23", profession: "designer" },
+    { id: 6, name: "vikas", age: "25", profession: "admin" },
+  ];
+
+  const newArr = arr.concat(arr2);
+  newArr.map((ele) => {
+    console.log(`id : ${ele.id}, Name : ${ele.name}, Age : ${ele.age}, Professeleon : ${ele.profession}`);
+  })
 }
